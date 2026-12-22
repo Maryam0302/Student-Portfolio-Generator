@@ -9,8 +9,7 @@ from database import (
     username_exists
 )
 
-from utils.pdf_generator import build_portfolio_pdf
-
+from pdf_generator import build_portfolio_pdf
 
 # =========================================
 # 1. PAGE CONFIGURATION
